@@ -57,6 +57,6 @@ We may update this policy. The date at the top shows the latest version. If we w
 
 ## 8. Contact
 
-**Contact:** [open an issue on our support page](https://github.com/JonShrestha/EasyMacCleaner-Support/issues). Issues are public, so please leave out private details.
+**Email:** [tonttu.products@gmail.com](mailto:tonttu.products@gmail.com)
 
 Use of the App is also covered by the [Terms of Use](TERMS.md).

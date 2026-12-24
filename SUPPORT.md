@@ -1,6 +1,6 @@
 # EasyMacCleaner Support
 
-**Contact:** [open an issue on our support page](https://github.com/JonShrestha/EasyMacCleaner-Support/issues). Issues are public, so please leave out private details.
+**Email:** [tonttu.products@gmail.com](mailto:tonttu.products@gmail.com)
 
 Please include your macOS version, the App version, and what happened. Don't send private files.
 

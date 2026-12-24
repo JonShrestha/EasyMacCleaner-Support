@@ -69,4 +69,4 @@ These Terms are governed by the laws of the United States and of the U.S. state 
 
 Jon Shrestha
 
-**Contact:** [open an issue on our support page](https://github.com/JonShrestha/EasyMacCleaner-Support/issues). Issues are public, so please leave out private details.
+**Email:** [tonttu.products@gmail.com](mailto:tonttu.products@gmail.com)
