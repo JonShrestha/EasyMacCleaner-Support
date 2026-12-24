@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**App:** EasyMacCleaner: Disk Clean, App Store version (the "App")
+**App:** EasyMacCleaner: Disk Cleaner, App Store version (the "App")
 **Bundle ID:** `com.easymaccleaner.app`
 **Developer:** Jon Shrestha ("we", "us")
 **Last updated:** December 24, 2026
